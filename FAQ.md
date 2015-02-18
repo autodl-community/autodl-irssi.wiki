@@ -8,7 +8,7 @@ If you know how to create a new tracker file or edit an existing tracker file to
 * Tracker IRC announcer name
 * A decent size sampling of announces from the announce channel (at least 5-10)
 
-Preferably, this information should be provided using a pastebin site.
+Preferably, this information should be provided using a pastebin site. More information may be requested if necessary.
 
 ### How do I fix this error:
 ``Error downloading files. Make sure autodl-irssi is started and configured properly (eg. password, port number): Error getting files listing: Error: Could not connect: (111) Connection refused``
@@ -22,4 +22,3 @@ This is an error that occurs in the ruTorrent plugin when it can't communicate w
 * your gui-server and gui-server-password settings may not be set in the ruTorrent plugin's conf.php
 * the gui-server and gui-server-password settings in your autodl.cfg may not match the settings in the ruTorrent plugin's conf.php
 * you may be using a seedbox from Feral Hosting; follow [their instructions](https://www.feralhosting.com/faq/view?question=142) to get it working
-
