@@ -202,6 +202,7 @@ _Enclose the macro in double quotes if it's possible that the macro contains spa
 **$(Media)**  
 **$(Tags)**  
 **$(Scene)**  
+**$(ReleaseGroup)**  
 **$(Log)**  
 **$(Cue)**
 
