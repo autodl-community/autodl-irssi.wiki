@@ -197,6 +197,7 @@ _Enclose the macro in double quotes if it's possible that the macro contains spa
 **$(Resolution)**  
 **$(Source)**  
 **$(Encoder)**  
+**$(Container)**  
 **$(Format)**  
 **$(Bitrate)**  
 **$(Media)**  
