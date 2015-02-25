@@ -1,5 +1,7 @@
 Create one [filter] header per filter. You can optionally name the filter like **[filter MY FILTER NAME]**. All filter options are optional! If you don't use any filter options, then everything will be downloaded because your filter doesn't filter out anything.
 
+**Note:** Not all filter options are supported on all trackers.
+
 ##### enabled
 > **Type:** Boolean  
 **Default:** true  
@@ -138,6 +140,10 @@ Create one [filter] header per filter. You can optionally name the filter like *
 > **Type:** Comma separated list
 **Example:** origins = P2P, Internal
 **Description:** Some trackers set the origin of a release in a more fine-grained manner than scene/non-scene.
+
+##### release-groups
+> **Type:** Comma separated list
+**Description:** Unless the release matches one of the release groups, it's not downloaded.
 
 ##### log
 > **Type:** Boolean  
