@@ -15,7 +15,22 @@ These options change the behavior of autodl-irssi. Place these options below the
 ##### output-level
 > **Type:** Integer greater than or equal to 0.
 **Default:** 3
-**Description:** Set the verbosity of autodl. Setting to 5 will output captured variables from announces.
+**Description:** Set the verbosity of autodl.
+
+##### debug
+> **Type:** Boolean
+**Default:** false
+**Description:** Enable lower level debug messages at set **output-level**.
+
+##### advanced-output-sites
+> **Type:** Comma separated list  
+**Example:** advanced-output-sites = tracker1, tracker2, tracker3  
+**Description:** Output captured variables from announces. It's compared against the tracker type found in ~/.irssi/scripts/AutodlIrssi/trackers/*.tracker as used by the **matched-sites** filter option. Open one of the files and locate the **type="XYZ"** line. Use the value inside the quotes, eg. **XYZ**. Setting ``advanced-output-sites = all`` will enable advanced output for all trackers.
+
+##### use-regex
+> **Type:** Boolean
+**Default:** false
+**Description:** Changes match/except-releases filter options to use regex instead of wildcard syntax globally. This can also be set per filter.
 
 ##### max-saved-releases
 > **Type:** Integer greater than or equal to 0.  
