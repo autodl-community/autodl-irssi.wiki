@@ -9,8 +9,8 @@ Create one [filter] header per filter. You can optionally name the filter like *
 **Description:** Use it to disable a filter. All filters are enabled by default.
 
 ##### use-regex
-> **Type:** Boolean
-**Default:** false
+> **Type:** Boolean  
+**Default:** false  
 **Description:** Changes match/except-releases filter options to use regex instead of wildcard syntax globally. This can also be set globally in the options header.
 
 ##### match-releases
@@ -80,9 +80,9 @@ Create one [filter] header per filter. You can optionally name the filter like *
 **Description:** If you don't want windows WMV files, this option could be useful. :) Valid encoders are: **XviD**, **DivX**, **x264**, **h.264** (or **h264**), **mpeg2** (or **mpeg-2**), **VC-1** (or **VC1**), **WMV**, **Remux** (or **h.264 Remux**, **h264 Remux**, **VC-1 Remux**, **VC1 Remux**).
 
 ##### containers
-> **Type:** Comma separated list
-**Example:** containers = mkv, mp4
-**Description:** Unless the release matches one of the containers, it's not downloaded. 
+> **Type:** Comma separated list  
+**Example:** containers = mkv, mp4  
+**Description:** Unless the release matches one of the containers, it's not downloaded.
 
 ##### years
 > **Type:** Number list  
@@ -142,7 +142,7 @@ Create one [filter] header per filter. You can optionally name the filter like *
 **Description:** Some trackers set the origin of a release in a more fine-grained manner than scene/non-scene.
 
 ##### release-groups
-> **Type:** Comma separated list
+> **Type:** Comma separated list  
 **Description:** Unless the release matches one of the release groups, it's not downloaded.
 
 ##### log
