@@ -1,0 +1,1 @@
+We no longer maintain copy of the autodl-setup seedbox setup script. It's recommended to follow the [[Manual Installation]] instructions provided in this wiki.
