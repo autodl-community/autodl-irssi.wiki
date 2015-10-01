@@ -47,7 +47,7 @@ Create one [filter] header per filter. You can optionally name the filter like *
 > **Type:** Size  
 **Example:** max-size = 2.5GB  
 **Default:** any size is allowed  
-**Description:** Used to filter out too big torrents. I recommend everyone to always use this option so you don't accidentally download a 100GB torrent! :D Set it to a reasonable value, eg. for TV-shows, set it to about twice the size of a normal episode (just in case it's a double-episode). This will automatically filter out season packs!
+**Description:** Used to filter out too big torrents. Set it to a reasonable value, eg. for TV-shows, set it to about twice the size of a normal episode (just in case it's a double-episode).
 
 ##### shows
 > **Type:** Comma separated list  
