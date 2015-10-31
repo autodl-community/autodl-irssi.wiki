@@ -21,7 +21,7 @@ Note: Make sure you're **not** root when you execute the following commands.
 
 	mkdir -p ~/.irssi/scripts/autorun
 	cd ~/.irssi/scripts
-	wget -O autodl-irssi.zip http://update.autodl-community.com/autodl-irssi-community.zip
+	curl -sL http://git.io/vlcND | grep -Po '(?<="browser_download_url": ")(.*-v[\d.]+.zip)' | xargs wget --quiet -O autodl-irssi.zip
 	unzip -o autodl-irssi.zip
 	rm autodl-irssi.zip
 	cp autodl-irssi.pl autorun/
