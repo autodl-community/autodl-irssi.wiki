@@ -1,4 +1,4 @@
-## ruTorrent
+## ruTorrent Plugin
 
 If you want to install the ruTorrent plugin, see the instructions [here](https://github.com/autodl-community/autodl-rutorrent/wiki)
 
