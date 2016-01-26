@@ -8,6 +8,12 @@ Create one [filter] header per filter. You can optionally name the filter like *
 **Example:** enabled = false  
 **Description:** Use it to disable a filter. All filters are enabled by default.
 
+##### priority
+> **Type:** Integer  
+**Default:** 0  
+**Example:** priority = 10  
+**Description:** Use it to determine the order by which filters are checked. Negative numbers are allowed.
+
 ##### use-regex
 > **Type:** Boolean  
 **Default:** false  
@@ -141,9 +147,13 @@ Create one [filter] header per filter. You can optionally name the filter like *
 **Example:** origins = P2P, Internal
 **Description:** Some trackers set the origin of a release in a more fine-grained manner than scene/non-scene.
 
-##### release-groups
+##### match-release-groups
 > **Type:** Comma separated list  
 **Description:** Unless the release matches one of the release groups, it's not downloaded.
+
+##### except-release-groups
+> **Type:** Comma separated list  
+**Description:** Opposite of match-release-groups. If the release matches one of the release gorups, it's not downloaded.
 
 ##### log
 > **Type:** Boolean  
