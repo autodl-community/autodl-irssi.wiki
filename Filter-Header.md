@@ -1,5 +1,5 @@
-* [General](#General)
-* [P2P](#P2P)
+* [General](#general)
+* [P2P](#p2p)
 * [TV/Movies](#tv-movies)
 * [Music](#music)
 * [Advanced](#advanced)
