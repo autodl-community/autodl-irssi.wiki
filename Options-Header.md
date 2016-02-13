@@ -1,3 +1,16 @@
+* [General](#general-options)
+* [Torrent Actions](#torrent-actions)
+	* [rTorrent](#rtorrent)
+	* [Watch Directory](#watch-directory)
+	* [uTorrent WebUI](#utorrent-webui)
+	* [FTP](#ftp)
+	* [Execute a Command](#execute-a-command)
+	* [uTorrent Dynamic Directory](#utorrent-dynamic-directory)
+* [Macros](#macros)
+* [Wake on LAN](#wake-on-lan)
+  
+## General Options
+
 These options change the behavior of autodl-irssi. Place these options below the **[options]** header.
 
 ##### rt-address
@@ -69,7 +82,7 @@ These options change the behavior of autodl-irssi. Place these options below the
 **Description:** Set it to the path of uTorrent if you're using an **upload-type** equal to **dyndir**.
 
 
-## Torrent action options
+## Torrent Actions
 autodl-irssi can save a torrent file to a watch directory, upload it to uTorrent webui, upload it to an FTP server, execute a program or use uTorrent to save it to a dynamic directory name that depends on the current torrent.
 
 By default, the global action set in your **[options]** header is used, but you can override it in any filter by placing a new **upload-type** in the **[filter]** header.
@@ -136,7 +149,7 @@ upload-ftp-path = /path/to/directory
 
 _Set FTP user, password, etc in the **[ftp]** header!_
 
-### Execute a command
+### Execute a Command
 ```
 upload-type = exec
 upload-command = /path/to/program
@@ -150,7 +163,7 @@ upload-args = all arguments here
 > The arguments given to the **upload-command**. Supports [macros](#macros).
 
 
-### uTorrent dynamic directory
+### uTorrent Dynamic Directory
 ```
 upload-type = dyndir
 upload-dyndir = c:\the\windows\path\$(macro)$(macro2)\$(macro3)
@@ -209,7 +222,7 @@ _Enclose the macro in double quotes if it's possible that the macro contains spa
 **$(Cue)**
 
 
-## Wake on LAN (WOL)
+## Wake on LAN
 It's possible to wake up the computer before uploading the torrent (uTorrent webui or FTP upload). You may need to make sure your BIOS and network card have WOL enabled.
 
 wol-mac-address = 00:11:22:33:44:55
