@@ -1,6 +1,6 @@
 * [General](#general)
 * [P2P](#p2p)
-* [TV/Movies](#tv-movies)
+* [TV/Movies](#tvmovies)
 * [Music](#music)
 * [Advanced](#advanced)
 * [Action](https://github.com/autodl-community/autodl-irssi/wiki/Options-Header/#torrent-actions)
