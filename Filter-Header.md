@@ -135,6 +135,12 @@ Create one [filter] header per filter. You can optionally name the filter like *
 **Example:** episodes = 1, 3, 5-10  
 **Description:** This is for TV-shows only. Unless the release matches one of the episodes, it's not downloaded.
 
+##### smart-episode
+> **Type:** Boolean  
+**Default:** false  
+**Example:** smart-episode = true  
+**Description:** Set to true to prevent downloading earlier episodes than your latest download. This option is set per filter, not per show, so it only makes sense to set one show per filter.
+
 ##### resolutions
 > **Type:** Comma separated list  
 **Example:** resolutions = SD, 720p, 1080p  
