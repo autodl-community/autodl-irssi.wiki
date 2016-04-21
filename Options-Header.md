@@ -187,7 +187,7 @@ _Enclose the macro in double quotes if it's possible that the macro contains spa
 **$(minute)** - Current minute.  
 **$(second)** - Current second.  
 **$(milli)** - Current millisecond.  
-**$(FilterName)** - Name of matched filter
+**$(FilterName)** - Name of matched filter.  
 **$(Site)** - Tracker type from the tracker file.  
 **$(Tracker)** - The long tracker name from the tracker file.  
 **$(TrackerShort)** - The short tracker name from the tracker file.  
